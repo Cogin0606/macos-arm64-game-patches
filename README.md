@@ -1,4 +1,4 @@
-# pad4pro-macos-patches
+# macos-arm64-game-patches
 
 macOS arm64 游戏兼容性补丁集合 —— 在**虚拟化 arm64 macOS**（如 Snapdragon 8 Elite 平板/设备上的 macOS 虚拟机，虚拟 Adreno GPU）上解决游戏启动/显示问题。
 
@@ -25,8 +25,8 @@ macOS arm64 游戏兼容性补丁集合 —— 在**虚拟化 arm64 macOS**（�
 ## 快速使用
 
 ```bash
-git clone git@github.com:Cogin0606/pad4pro-macos-patches.git
-cd pad4pro-macos-patches
+git clone git@github.com:Cogin0606/macos-arm64-game-patches.git
+cd macos-arm64-game-patches
 
 # 1) 星露谷 1.6.15（自备已安装的 App）
 ./stardew-valley-arm64/patch.sh "$HOME/Documents/Stardew Valley.app"
