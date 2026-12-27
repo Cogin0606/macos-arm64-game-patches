@@ -1,0 +1,12 @@
+pad4pro-macos-patches — notices
+
+1. The MIT License (LICENSE) covers the scripts, documentation, source code and
+   the self-built libNoDirectDisplay.dylib in this repository.
+2. Open-source libraries bundled under stardew-valley-arm64/libs/ remain under
+   their own licenses: SDL2 (zlib), SkiaSharp/Skia (MIT / BSD-3-Clause),
+   OpenAL Soft (LGPL-2.1-or-later). See stardew-valley-arm64/libs/SOURCES.md.
+3. .NET runtime and apphost downloaded by patch.sh are MIT-licensed (Microsoft).
+4. Stardew Valley is (c) ConcernedApe; Hades II is (c) Supergiant Games.
+   This repository is not affiliated with the games' developers/publishers,
+   contains NO game files, and is intended only for owners of legitimate copies
+   making compatibility modifications for personal use.
