@@ -25,7 +25,7 @@ macOS arm64 游戏兼容性补丁集合 —— 在**虚拟化 arm64 macOS**（�
 ## 快速使用
 
 ```bash
-git clone git@github.com:Cogin0606/macos-arm64-game-patches.git
+git clone https://github.com/Cogin0606/macos-arm64-game-patches.git
 cd macos-arm64-game-patches
 
 # 1) 星露谷 1.6.15（自备已安装的 App）
